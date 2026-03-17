@@ -1,0 +1,16 @@
+﻿using ConsultorioApi.Models;
+using Microsoft.EntityFrameworkCore;
+
+namespace ConsultorioApi.Data
+{
+    public class AppDbContext : DbContext
+    {
+        public AppDbContext(DbContextOptions options) : base(options)
+        {
+        }
+
+        public DbSet<Consultorio> Consultorios { get; set; }
+        public DbSet<Paciente> Pacientes { get; set; }
+        public DbSet<Medico> Medicos { get; set; }
+    }
+}
